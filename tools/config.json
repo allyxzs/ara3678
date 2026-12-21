@@ -1,0 +1,33 @@
+{
+ "n": 3678,
+ "name": "Cycling Routes Elevation & Effort Estimator",
+ "function": "estimates effort for bike routes with a Naismith-style model: time, climb per km, effort score and energy",
+ "palette": "#34d399",
+ "layout": "bench",
+ "port": 36780,
+ "defaults": [
+  55.0,
+  620.0,
+  496,
+  8.0
+ ],
+ "result": [
+  12.31,
+  11.27,
+  66.0,
+  4421.0
+ ],
+ "inputs": [
+  "Distance (km, your number)",
+  "Total ascent (m)",
+  "Total descent (m)",
+  "Pack / load (kg)"
+ ],
+ "outputs": [
+  "Naismith-style time (hours)",
+  "Climb per km (m/km)",
+  "Effort score",
+  "Energy estimate (kcal)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"34\" cy=\"84\" r=\"20\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"7\"/><circle cx=\"88\" cy=\"84\" r=\"20\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"7\"/><path d=\"M34 84 L56 48 H84 M56 48 L88 84 M56 48 L50 84\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"6\"/></svg>"
+}
