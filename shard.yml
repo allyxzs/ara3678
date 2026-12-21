@@ -1,0 +1,10 @@
+name: ara3678
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Cycling Routes Elevation & Effort Estimator — estimates effort for bike routes with a Naismith-style model: time, climb per km, effort score and energy (ARA 3678, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3678:
+    main: src/main.cr
